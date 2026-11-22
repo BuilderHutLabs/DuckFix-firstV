@@ -2,7 +2,7 @@ import { useState } from 'react';
 
 export type ThemeChoice = 'auto' | 'light' | 'dark';
 
-export const THEME_KEY = 'wduck-theme';
+export const THEME_KEY = 'firstV:wduck-theme';
 const BAR_COLOR = { light: '#f2f2f7', dark: '#000000' } as const;
 
 export function loadTheme(): ThemeChoice {
@@ -57,7 +57,7 @@ export function initTheme(): void {
 
 export type PaletteChoice = 'warm' | 'blue' | 'mint' | 'lavender';
 
-export const PALETTE_KEY = 'duckfix-palette';
+export const PALETTE_KEY = 'firstV:duckfix-palette';
 const PALETTES: PaletteChoice[] = ['warm', 'blue', 'mint', 'lavender'];
 
 export function loadPalette(): PaletteChoice {

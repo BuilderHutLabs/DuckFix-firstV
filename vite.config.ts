@@ -22,7 +22,7 @@ function dropDevOnlyPages(): Plugin {
 const THEME_COLOR = '#f2f2f7';
 
 export default defineConfig({
-  base: '/duckfix/',
+  base: '/DuckFix-firstV/',
   plugins: [
     react(),
     dropDevOnlyPages(),
@@ -30,12 +30,12 @@ export default defineConfig({
       registerType: 'prompt',
       includeAssets: ['icons/*.png'],
       manifest: {
-        name: 'DuckFix',
-        short_name: 'DuckFix',
+        name: 'DuckFix firstV',
+        short_name: 'DuckFix 1',
         description: 'Automatyczne obracanie i prostowanie skanów PDF',
         lang: 'pl',
-        start_url: '/duckfix/',
-        scope: '/duckfix/',
+        start_url: '/DuckFix-firstV/',
+        scope: '/DuckFix-firstV/',
         display: 'standalone',
         theme_color: THEME_COLOR,
         background_color: THEME_COLOR,

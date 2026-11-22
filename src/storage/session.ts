@@ -17,7 +17,7 @@ const SOURCES = 'sources';
 
 let store: UseStore | null = null;
 /** Created lazily: createStore opens the database at once and may throw synchronously. */
-const db = (): UseStore => (store ??= createStore('wduck', 'session'));
+const db = (): UseStore => (store ??= createStore('firstV-wduck', 'session'));
 
 async function safely<T>(what: string, fallback: T, fn: () => Promise<T>): Promise<T> {
   try {

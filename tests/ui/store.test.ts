@@ -262,12 +262,12 @@ describe('app store', () => {
   });
 
   it('deskew setting is read from and saved to storage; broken storage falls back to on', () => {
-    const map = new Map<string, string>([['wduck.deskew', '0']]);
+    const map = new Map<string, string>([['firstV:wduck.deskew', '0']]);
     const storage = { getItem: (k: string) => map.get(k) ?? null, setItem: (k: string, v: string) => void map.set(k, v) };
     const store = createAppStore(fakeDeps({ storage }));
     expect(store.getState().deskew).toBe(false);
     store.setDeskew(true);
-    expect(map.get('wduck.deskew')).toBe('1');
+    expect(map.get('firstV:wduck.deskew')).toBe('1');
 
     const throwing = {
       getItem: () => {
